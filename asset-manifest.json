@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/saudi-digital-services/static/css/main.9bef137e.css",
+    "main.js": "/saudi-digital-services/static/js/main.54b319c2.js",
+    "static/js/453.f9c6d873.chunk.js": "/saudi-digital-services/static/js/453.f9c6d873.chunk.js",
+    "static/media/Lyon Arabic Text Semibold.otf": "/saudi-digital-services/static/media/Lyon Arabic Text Semibold.1a0153ac10beb9193df2.otf",
+    "static/media/Lyon Arabic Text Bold.otf": "/saudi-digital-services/static/media/Lyon Arabic Text Bold.32971e08c834d52d34e5.otf",
+    "static/media/Lyon Arabic Text Regular.otf": "/saudi-digital-services/static/media/Lyon Arabic Text Regular.1f1dfe289e8da8bbb1af.otf",
+    "static/media/Lyon Arabic Display Medium.otf": "/saudi-digital-services/static/media/Lyon Arabic Display Medium.c4ebe8477aae59156cfe.otf",
+    "static/media/Lyon Arabic Display Bold.otf": "/saudi-digital-services/static/media/Lyon Arabic Display Bold.8fd70e5c032a26ce90c7.otf",
+    "static/media/Lyon Arabic Display Black.otf": "/saudi-digital-services/static/media/Lyon Arabic Display Black.105c7d8cb775e661d7a1.otf",
+    "static/media/Lyon Arabic Display Regular.otf": "/saudi-digital-services/static/media/Lyon Arabic Display Regular.8f9503c02fa34266bbd6.otf",
+    "static/media/Lyon Text Semibold.otf": "/saudi-digital-services/static/media/Lyon Text Semibold.d7e173ac201f5cd84bb7.otf",
+    "static/media/Lyon Text Bold.otf": "/saudi-digital-services/static/media/Lyon Text Bold.c7404c0d0a5fbc5201d8.otf",
+    "static/media/Lyon Text Regular.otf": "/saudi-digital-services/static/media/Lyon Text Regular.fd915fa58c5e7b144262.otf",
+    "static/media/Lyon Display Medium.otf": "/saudi-digital-services/static/media/Lyon Display Medium.aa868ab447b25cb2367c.otf",
+    "static/media/Lyon Display Bold.otf": "/saudi-digital-services/static/media/Lyon Display Bold.b5a0378661f2e773c338.otf",
+    "static/media/Lyon Display Regular.otf": "/saudi-digital-services/static/media/Lyon Display Regular.6908af66ed01ef308bbb.otf",
+    "index.html": "/saudi-digital-services/index.html",
+    "main.9bef137e.css.map": "/saudi-digital-services/static/css/main.9bef137e.css.map",
+    "main.54b319c2.js.map": "/saudi-digital-services/static/js/main.54b319c2.js.map",
+    "453.f9c6d873.chunk.js.map": "/saudi-digital-services/static/js/453.f9c6d873.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9bef137e.css",
+    "static/js/main.54b319c2.js"
+  ]
+}
