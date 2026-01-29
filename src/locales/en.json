@@ -1,0 +1,614 @@
+{
+  "header": {
+    "logo": "Saudi Digital",
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "services": "Services",
+      "industries": "Industries",
+      "process": "Process",
+      "pricing": "Pricing",
+      "portfolio": "Portfolio",
+      "testimonials": "Testimonials",
+      "faq": "FAQ",
+      "contact": "Contact"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Built for Businesses That Want to Grow Online",
+      "subtitle": "Your digital journey starts here.",
+      "cta": "Get Started Today",
+      "pricing": "View Pricing"
+    },
+    "industries": {
+      "title": "Built for Businesses That Want to Grow Online",
+      "restaurants": {
+        "title": "🍽️ Restaurants & Cafés",
+        "description": "Online menus, ordering systems, and customer engagement"
+      },
+      "fashion": {
+        "title": "👗 Clothing & Fashion",
+        "description": "E-commerce stores and brand showcases"
+      },
+      "fitness": {
+        "title": "💪 Gyms & Fitness",
+        "description": "Membership systems and class bookings"
+      },
+      "medical": {
+        "title": "🏥 Clinics & Medical",
+        "description": "Appointment booking and patient management"
+      },
+      "realestate": {
+        "title": "🏠 Real Estate",
+        "description": "Property listings and lead generation"
+      },
+      "startups": {
+        "title": "🚀 Startups & Local Shops",
+        "description": "Complete digital presence solutions"
+      }
+    },
+    "services": {
+      "title": "What We Do",
+      "website": {
+        "title": "Website Design",
+        "description": "Professional websites that represent your brand perfectly"
+      },
+      "mobile": {
+        "title": "Mobile-Friendly Experience",
+        "description": "Responsive designs that work perfectly on all devices"
+      },
+      "visibility": {
+        "title": "Online Visibility",
+        "description": "Get found by customers searching for your services"
+      },
+      "automation": {
+        "title": "Business Automation",
+        "description": "Streamline operations with smart digital solutions"
+      },
+      "security": {
+        "title": "Secure & Reliable Systems",
+        "description": "Enterprise-grade security and 99.9% uptime"
+      }
+    },
+    "whyChoose": {
+      "title": "Why Choose Us",
+      "subtitle": "Local Market Understanding. Global-Level Quality.",
+      "saudiMarket": {
+        "title": "✅ Saudi Market Focused",
+        "description": "We understand local business needs and customer behavior"
+      },
+      "bilingual": {
+        "title": "🌐 Arabic & English Support",
+        "description": "Bilingual websites and customer support"
+      },
+      "affordable": {
+        "title": "💰 Affordable Packages",
+        "description": "Transparent pricing with no hidden costs"
+      },
+      "support": {
+        "title": "🤝 Ongoing Support",
+        "description": "We're with you every step of your digital journey"
+      }
+    },
+    "cta": {
+      "title": "Ready to Grow Your Business Online?",
+      "subtitle": "Your digital journey starts here.",
+      "getStarted": "Get Started Today",
+      "viewPricing": "View Pricing"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Who We Are",
+      "subtitle": "We are a Saudi-focused digital service company helping local businesses build a strong and professional online presence."
+    },
+    "story": {
+      "title": "Our Story",
+      "text1": "Our mission is simple: make technology easy, affordable, and effective for businesses in Saudi Arabia.",
+      "text2": "We understand the unique challenges that Saudi businesses face in the digital world, and we're here to bridge that gap with solutions that actually work."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "text": "To help every Saudi business succeed online."
+    },
+    "values": {
+      "title": "Our Values",
+      "transparency": {
+        "title": "🤝 Transparency",
+        "description": "Clear communication and honest pricing with no surprises"
+      },
+      "quality": {
+        "title": "⭐ Quality",
+        "description": "Professional results that exceed expectations"
+      },
+      "partnership": {
+        "title": "🚀 Long-term Partnership",
+        "description": "We grow with your business, not just build and leave"
+      },
+      "success": {
+        "title": "🎯 Customer Success",
+        "description": "Your success is our success - we measure our impact by your growth"
+      }
+    }
+  },
+  "industries": {
+    "hero": {
+      "title": "Solutions Designed for Your Industry",
+      "subtitle": "We understand your business needs and build solutions that work for your customers"
+    },
+    "restaurants": {
+      "title": "🍽️ Restaurants & Cafés",
+      "description": "Perfect solutions for food businesses:",
+      "features": [
+        "Online menu displays",
+        "Order management systems",
+        "Delivery integration",
+        "Customer reviews",
+        "Table reservation systems"
+      ]
+    },
+    "fashion": {
+      "title": "👗 Fashion & Clothing Brands",
+      "description": "Showcase your style online:",
+      "features": [
+        "Product catalogs",
+        "E-commerce stores",
+        "Size guides",
+        "Customer accounts",
+        "Inventory management"
+      ]
+    },
+    "fitness": {
+      "title": "💪 Gyms & Fitness Centers",
+      "description": "Manage memberships and classes:",
+      "features": [
+        "Class scheduling",
+        "Membership management",
+        "Trainer profiles",
+        "Online bookings",
+        "Progress tracking"
+      ]
+    },
+    "medical": {
+      "title": "🏥 Clinics & Medical Centers",
+      "description": "Professional healthcare solutions:",
+      "features": [
+        "Appointment booking",
+        "Doctor profiles",
+        "Service descriptions",
+        "Patient portals",
+        "Insurance information"
+      ]
+    },
+    "realestate": {
+      "title": "🏠 Real Estate & Brokers",
+      "description": "Showcase properties effectively:",
+      "features": [
+        "Property listings",
+        "Virtual tours",
+        "Search filters",
+        "Lead capture forms",
+        "Agent profiles"
+      ]
+    },
+    "startups": {
+      "title": "🚀 Startups & Local Shops",
+      "description": "Complete digital presence:",
+      "features": [
+        "Brand websites",
+        "Product showcases",
+        "Contact systems",
+        "Social integration",
+        "Growth analytics"
+      ]
+    }
+  },
+  "process": {
+    "hero": {
+      "title": "How We Work",
+      "subtitle": "A clear, simple process that gets results"
+    },
+    "steps": [
+      {
+        "title": "Consultation",
+        "description": "We understand your business and goals. We listen to your needs, analyze your market, and identify the best digital solutions for your success."
+      },
+      {
+        "title": "Planning",
+        "description": "We design the right digital solution. Creating detailed plans, wireframes, and strategies tailored specifically for your business requirements."
+      },
+      {
+        "title": "Development",
+        "description": "We build your website or system. Using modern technologies and best practices to create fast, secure, and user-friendly solutions."
+      },
+      {
+        "title": "Launch",
+        "description": "Your business goes live online. We handle all technical aspects of the launch and ensure everything works perfectly from day one."
+      },
+      {
+        "title": "Support",
+        "description": "We stay with you for growth and updates. Ongoing maintenance, support, and optimization to help your business continue growing online."
+      }
+    ]
+  },
+  "portfolio": {
+    "hero": {
+      "title": "Our Work Speaks for Itself",
+      "subtitle": "Real projects, real results for Saudi businesses"
+    },
+    "projects": [
+      {
+        "name": "Al-Noor Restaurant",
+        "industry": "Restaurant",
+        "description": "Complete online ordering system with menu management",
+        "result": "300% increase in online orders within 2 months"
+      },
+      {
+        "name": "Fashionista Boutique",
+        "industry": "Fashion",
+        "description": "E-commerce website with inventory management",
+        "result": "Expanded customer base by 250% across Saudi Arabia"
+      },
+      {
+        "name": "FitLife Gym",
+        "industry": "Fitness",
+        "description": "Membership management and class booking system",
+        "result": "Streamlined operations and improved member satisfaction"
+      },
+      {
+        "name": "Dr. Ahmed Clinic",
+        "industry": "Healthcare",
+        "description": "Appointment booking system with patient portal",
+        "result": "Reduced phone calls by 60% and improved scheduling"
+      },
+      {
+        "name": "Golden Properties",
+        "industry": "Real Estate",
+        "description": "Property listing website with advanced search",
+        "result": "Generated 150+ qualified leads in first month"
+      },
+      {
+        "name": "Tech Startup Hub",
+        "industry": "Technology",
+        "description": "Corporate website with investor portal",
+        "result": "Professional online presence that secured funding"
+      }
+    ],
+    "cta": {
+      "title": "Ready to Join Our Success Stories?",
+      "subtitle": "Let's create a digital solution that drives real results for your business",
+      "button": "Start Your Project"
+    }
+  },
+  "testimonials": {
+    "hero": {
+      "title": "What Our Clients Say",
+      "subtitle": "Real feedback from real Saudi businesses"
+    },
+    "testimonials": [
+      {
+        "name": "Ahmed Al-Rashid",
+        "business": "Al-Noor Restaurant",
+        "text": "Professional, reliable, and very supportive. Our online orders increased dramatically after working with Saudi Digital.",
+        "rating": 5
+      },
+      {
+        "name": "Fatima Al-Zahra",
+        "business": "Fashionista Boutique",
+        "text": "Our business looks more professional online now. The team understood exactly what we needed for our fashion brand.",
+        "rating": 5
+      },
+      {
+        "name": "Mohammed Al-Saud",
+        "business": "FitLife Gym",
+        "text": "The booking system they built saved us hours of work every day. Members love the easy online scheduling.",
+        "rating": 5
+      },
+      {
+        "name": "Dr. Sarah Al-Mahmoud",
+        "business": "Al-Mahmoud Clinic",
+        "text": "Patient appointments are now so much easier to manage. The system is user-friendly for both staff and patients.",
+        "rating": 5
+      },
+      {
+        "name": "Khalid Al-Otaibi",
+        "business": "Golden Properties",
+        "text": "We're getting more qualified leads than ever before. The website perfectly showcases our properties.",
+        "rating": 5
+      },
+      {
+        "name": "Nora Al-Faisal",
+        "business": "Tech Startup Hub",
+        "text": "They delivered exactly what we promised investors. Professional, on-time, and within budget.",
+        "rating": 5
+      }
+    ],
+    "cta": {
+      "title": "Join Our Happy Clients",
+      "subtitle": "Start your success story today",
+      "button": "Get Started Now"
+    }
+  },
+  "heroSlider": {
+    "slides": [
+      {
+        "title": "We Turn Saudi Businesses Into Online Brands",
+        "subtitle": "Websites, online presence, and digital systems that help your business grow in Saudi Arabia.",
+        "primaryButton": "🚀 Get Started",
+        "secondaryButton": "📞 Free Consultation"
+      },
+      {
+        "title": "Professional Websites That Drive Results",
+        "subtitle": "Custom-built websites designed specifically for Saudi businesses with Arabic & English support.",
+        "primaryButton": "View Services",
+        "secondaryButton": "See Portfolio"
+      },
+      {
+        "title": "E-Commerce Solutions for Growing Businesses",
+        "subtitle": "Sell online, accept orders, and expand your reach across Saudi Arabia with our e-commerce platforms.",
+        "primaryButton": "Start Selling",
+        "secondaryButton": "Learn More"
+      },
+      {
+        "title": "Digital Solutions Built for Saudi Market",
+        "subtitle": "Local expertise meets global standards. We understand your customers and build accordingly.",
+        "primaryButton": "Our Process",
+        "secondaryButton": "Contact Us"
+      }
+    ]
+  },
+  "footer": {
+    "company": {
+      "name": "Saudi Digital",
+      "tagline": "Your Business, Online & Growing",
+      "description": "Digital Solutions for Saudi Businesses"
+    },
+    "services": {
+      "title": "Services",
+      "links": [
+        "Website Design",
+        "Online Presence",
+        "E-Commerce",
+        "Maintenance",
+        "Custom Solutions"
+      ]
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "links": [
+        "About Us",
+        "Industries",
+        "Our Process",
+        "Pricing",
+        "Contact"
+      ]
+    },
+    "contact": {
+      "title": "Contact Info",
+      "phone": "📞 +966 555 350 000",
+      "email": "📧 info@saudidigital.com",
+      "whatsapp": "📱 WhatsApp Available",
+      "location": "🏢 Riyadh, Saudi Arabia"
+    },
+    "copyright": "© 2026 Saudi Digital Services. All rights reserved."
+  },
+  "services": {
+    "hero": {
+      "title": "Our Digital Services",
+      "subtitle": "Complete digital solutions designed specifically for Saudi businesses"
+    },
+    "website": {
+      "title": "🌐 Website Design & Development",
+      "subtitle": "Your Business. Your Brand. Your Website.",
+      "features": [
+        "Custom business websites",
+        "Arabic & English support",
+        "Mobile responsive design",
+        "Fast & secure hosting"
+      ]
+    },
+    "presence": {
+      "title": "📍 Online Presence Setup",
+      "subtitle": "Be Found Where Your Customers Are",
+      "features": [
+        "Google Business Profile",
+        "Social media integration",
+        "Brand consistency",
+        "Local SEO optimization"
+      ]
+    },
+    "ecommerce": {
+      "title": "🛒 E-Commerce & Ordering Systems",
+      "subtitle": "Sell Online. Accept Orders. Grow Faster.",
+      "perfectFor": "Perfect for:",
+      "types": [
+        "🍽️ Restaurants",
+        "👗 Clothing brands",
+        "🏪 Local stores"
+      ]
+    },
+    "maintenance": {
+      "title": "🔧 Website Maintenance & Support",
+      "subtitle": "We Handle the Tech. You Run the Business.",
+      "features": [
+        "Regular updates",
+        "Security monitoring",
+        "Daily backups",
+        "24/7 support"
+      ]
+    },
+    "custom": {
+      "title": "⚙️ Custom Business Solutions",
+      "subtitle": "Built Exactly For Your Business",
+      "description": "Need something specific? We build:",
+      "solutions": [
+        "📅 Booking systems",
+        "📊 CRM solutions",
+        "🎛️ Admin panels",
+        "🤖 Automation tools",
+        "📱 Mobile apps",
+        "🔗 API integrations"
+      ]
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "subtitle": "Let's discuss which services are right for your business",
+      "button": "Get Free Consultation"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Let's Build Your Online Presence",
+      "subtitle": "Your digital journey starts here"
+    },
+    "form": {
+      "title": "Get Started Today",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "business": "Business Name",
+      "service": "Service Needed",
+      "serviceOptions": {
+        "select": "Select a service",
+        "website": "Website Design",
+        "ecommerce": "E-Commerce Store",
+        "presence": "Online Presence Setup",
+        "maintenance": "Website Maintenance",
+        "custom": "Custom Solution"
+      },
+      "message": "Tell us about your project",
+      "submit": "Send Message",
+      "successMessage": "Thank you for your message! We'll get back to you within 24 hours."
+    },
+    "info": {
+      "title": "Contact Information",
+      "phone": "Phone:",
+      "email": "Email:",
+      "whatsapp": "WhatsApp:",
+      "whatsappDesc": "Available for quick questions",
+      "location": "Location:",
+      "locationValue": "Riyadh, Saudi Arabia"
+    },
+    "whyChoose": {
+      "title": "Why Choose Us?",
+      "features": [
+        "Free consultation",
+        "Saudi market expertise",
+        "Arabic & English support",
+        "Transparent pricing",
+        "Ongoing support"
+      ]
+    }
+  },
+  "faq": {
+    "hero": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Everything you need to know about working with us"
+    },
+    "questions": [
+      {
+        "question": "How long does a website take?",
+        "answer": "Most websites are completed within 2-4 weeks. Complex projects may take 6-8 weeks. We'll give you a clear timeline during consultation."
+      },
+      {
+        "question": "Do you support Arabic language?",
+        "answer": "Yes! All our websites support both Arabic and English. We understand the importance of serving Saudi customers in their preferred language."
+      },
+      {
+        "question": "Do you provide ongoing support?",
+        "answer": "Absolutely. We offer maintenance packages and ongoing support to keep your website secure, updated, and running smoothly."
+      },
+      {
+        "question": "Can I update content myself?",
+        "answer": "Yes, we build user-friendly admin panels that allow you to update content, add products, and manage your website without technical knowledge."
+      },
+      {
+        "question": "What's included in the price?",
+        "answer": "Our packages include design, development, hosting setup, domain configuration, basic SEO, and initial support. No hidden costs."
+      },
+      {
+        "question": "Do you work with small businesses?",
+        "answer": "Yes! We specialize in helping small and medium Saudi businesses establish their online presence. We have packages for every budget."
+      },
+      {
+        "question": "Can you help with online marketing?",
+        "answer": "We focus on web development and online presence setup. We can recommend trusted marketing partners for advertising and social media."
+      },
+      {
+        "question": "What if I'm not satisfied?",
+        "answer": "We work closely with you throughout the process and offer revisions to ensure you're completely happy with the final result."
+      }
+    ],
+    "stillHaveQuestions": {
+      "title": "Still Have Questions?",
+      "description": "We're here to help! Contact us for a free consultation and get all your questions answered.",
+      "button": "Contact Us"
+    }
+  },
+  "pricing": {
+    "hero": {
+      "title": "Simple & Transparent Pricing",
+      "subtitle": "Choose the package that fits your business needs"
+    },
+    "packages": {
+      "starter": {
+        "title": "Starter Package",
+        "subtitle": "Perfect for small businesses",
+        "price": "SAR 2,999",
+        "features": [
+          "Business website (5 pages)",
+          "Mobile friendly design",
+          "Basic SEO setup",
+          "Contact forms",
+          "3 months support"
+        ],
+        "button": "Get Started"
+      },
+      "growth": {
+        "title": "Growth Package",
+        "subtitle": "For growing brands",
+        "price": "SAR 5,999",
+        "popular": "POPULAR",
+        "features": [
+          "Advanced website (10 pages)",
+          "Online presence setup",
+          "E-commerce ready",
+          "Google Business Profile",
+          "6 months maintenance",
+          "Analytics setup"
+        ],
+        "button": "Get Started"
+      },
+      "custom": {
+        "title": "Custom Package",
+        "subtitle": "For large or special businesses",
+        "price": "Custom Quote",
+        "features": [
+          "Tailored solutions",
+          "Advanced features",
+          "Custom integrations",
+          "Dedicated support",
+          "Full maintenance",
+          "Priority updates"
+        ],
+        "button": "📞 Get Custom Quote"
+      }
+    },
+    "allInclude": {
+      "title": "All Packages Include:",
+      "features": [
+        "Arabic & English support",
+        "Mobile responsive design",
+        "Fast loading speeds",
+        "Security features",
+        "Free domain setup",
+        "Email support"
+      ]
+    }
+  },
+  "common": {
+    "languageSwitch": "العربية",
+    "result": "Result:"
+  }
+}

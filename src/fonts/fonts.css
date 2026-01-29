@@ -1,0 +1,107 @@
+/* Lyon Arabic Display Fonts */
+@font-face {
+  font-family: 'Lyon Arabic Display';
+  src: url('./lyon-arabic-display/Lyon Arabic Display Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lyon Arabic Display';
+  src: url('./lyon-arabic-display/Lyon Arabic Display Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lyon Arabic Display';
+  src: url('./lyon-arabic-display/Lyon Arabic Display Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lyon Arabic Display';
+  src: url('./lyon-arabic-display/Lyon Arabic Display Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Lyon Arabic Text Fonts */
+@font-face {
+  font-family: 'Lyon Arabic Text';
+  src: url('./lyon-arabic-text/Lyon Arabic Text Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lyon Arabic Text';
+  src: url('./lyon-arabic-text/Lyon Arabic Text Semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lyon Arabic Text';
+  src: url('./lyon-arabic-text/Lyon Arabic Text Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Lyon Display Fonts (English) */
+@font-face {
+  font-family: 'Lyon Display';
+  src: url('./lyon-display/Lyon Display Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lyon Display';
+  src: url('./lyon-display/Lyon Display Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lyon Display';
+  src: url('./lyon-display/Lyon Display Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Lyon Text Fonts (English) */
+@font-face {
+  font-family: 'Lyon Text';
+  src: url('./lyon-text/Lyon Text Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lyon Text';
+  src: url('./lyon-text/Lyon Text Semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lyon Text';
+  src: url('./lyon-text/Lyon Text Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
