@@ -183,11 +183,11 @@ const Contact: React.FC = () => {
                 <div className="card-text">
                   <div style={{ marginBottom: '20px' }}>
                     <strong>📞 {t('contact.info.phone')}</strong><br />
-                    +966 555 350 000
+                    +966 579 468 040
                   </div>
                   <div style={{ marginBottom: '20px' }}>
                     <strong>📧 {t('contact.info.email')}</strong><br />
-                    info@saudidigital.com
+                    dehaatechnology@gmail.com
                   </div>
                   <div style={{ marginBottom: '20px' }}>
                     <strong>📱 {t('contact.info.whatsapp')}</strong><br />
@@ -208,6 +208,35 @@ const Contact: React.FC = () => {
                       <li key={index} style={{ marginBottom: '10px' }}>{feature}</li>
                     ))}
                   </ul>
+                </div>
+              </div>
+
+              {/* Social Media Card */}
+              <div className="card" style={{ marginTop: '30px' }}>
+                <h3 className="card-title">Follow Us on Social Media</h3>
+                <div className="card-text">
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                    <a href="https://github.com/dehaatechnology-hash" target="_blank" rel="noopener noreferrer" 
+                       style={{ color: '#667eea', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                      <span>🐙</span> GitHub: dehaatechnology-hash
+                    </a>
+                    <a href="https://x.com/DehaaTec" target="_blank" rel="noopener noreferrer" 
+                       style={{ color: '#667eea', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                      <span>🐦</span> Twitter: @DehaaTec
+                    </a>
+                    <a href="https://www.tiktok.com/@DehaaTec" target="_blank" rel="noopener noreferrer" 
+                       style={{ color: '#667eea', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                      <span>🎵</span> TikTok: DehaaTec
+                    </a>
+                    <a href="https://www.instagram.com/dehaatechnology" target="_blank" rel="noopener noreferrer" 
+                       style={{ color: '#667eea', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                      <span>📷</span> Instagram: dehaatechnology
+                    </a>
+                    <a href="https://linkedin.com/in/dehaa-technology-27a64b3ab" target="_blank" rel="noopener noreferrer" 
+                       style={{ color: '#667eea', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                      <span>💼</span> LinkedIn: dehaa-technology
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>

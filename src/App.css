@@ -10,6 +10,14 @@ body {
   font-family: 'Lyon Text', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.6;
   color: #333;
+  overflow-x: hidden;
+  /* Prevent horizontal scroll */
+  width: 100%;
+}
+
+html {
+  overflow-x: hidden;
+  width: 100%;
 }
 
 /* Arabic Font Support */
@@ -18,15 +26,20 @@ body {
 }
 
 /* Headings */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: 'Lyon Display', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-[dir="rtl"] h1, 
-[dir="rtl"] h2, 
-[dir="rtl"] h3, 
-[dir="rtl"] h4, 
-[dir="rtl"] h5, 
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5,
 [dir="rtl"] h6 {
   font-family: 'Lyon Arabic Display', 'Segoe UI', 'Tahoma', 'Arial', 'Helvetica Neue', sans-serif;
 }
@@ -50,6 +63,8 @@ main {
 
 .section {
   padding: 80px 0;
+  overflow: hidden;
+  /* Prevent horizontal scroll from child elements */
 }
 
 .section-title {
@@ -114,7 +129,9 @@ main {
 }
 
 .grid-3 {
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: stretch;
+  /* Ensure cards are same height */
 }
 
 .grid-4 {
@@ -173,14 +190,35 @@ main {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1rem 0;
+  padding: 0;
+  height: 80px;
 }
 
 .logo {
-  font-size: 1.5rem;
-  font-weight: bold;
-  color: #667eea;
+  display: flex;
+  align-items: center;
   text-decoration: none;
+}
+
+.logo-img {
+  height: 160px;
+  width: auto;
+  object-fit: contain;
+  transition: all 0.3s ease;
+  z-index: 1001;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+@media (max-width: 768px) {
+  .logo-img {
+    height: 60px;
+    /* Scaled down for mobile */
+  }
+
+  .header-content {
+    height: 70px;
+    /* Compact header for mobile */
+  }
 }
 
 .header-right {
@@ -193,7 +231,8 @@ main {
 .desktop-nav .nav {
   display: flex;
   list-style: none;
-  gap: 30px;
+  gap: 20px;
+  /* Reduced from 30px to prevent overlap */
 }
 
 .desktop-nav .nav a {
@@ -205,6 +244,16 @@ main {
 
 .desktop-nav .nav a:hover {
   color: #667eea;
+}
+
+@media (max-width: 1200px) {
+  .desktop-nav .nav {
+    gap: 12px;
+  }
+
+  .desktop-nav .nav a {
+    font-size: 0.9rem;
+  }
 }
 
 /* Mobile Menu Button */
@@ -409,6 +458,30 @@ main {
   color: white;
 }
 
+/* Social Media Links */
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.social-link {
+  color: #ccc;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  padding: 5px 0;
+  font-size: 0.9rem;
+}
+
+.social-link:hover {
+  color: #667eea;
+  transform: translateX(5px);
+}
+
+[dir="rtl"] .social-link:hover {
+  transform: translateX(-5px);
+}
+
 .footer-bottom {
   border-top: 1px solid #2d3748;
   padding-top: 20px;
@@ -421,51 +494,75 @@ main {
   .hero-title {
     font-size: 2.5rem;
   }
-  
+
   .hero-subtitle {
     font-size: 1.1rem;
   }
-  
+
   .section-title {
     font-size: 2rem;
   }
-  
+
+  .section-subtitle {
+    margin-bottom: 30px;
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+
   /* Hide desktop navigation on mobile */
   .desktop-nav {
     display: none;
   }
-  
+
   /* Show mobile menu button */
   .mobile-menu-btn {
     display: block;
   }
-  
+
   .hero-buttons {
     flex-direction: column;
     align-items: center;
+    width: 100%;
+    gap: 15px;
   }
-  
+
+  .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+
   .grid-4 {
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   }
-  
+
   .header-content {
     flex-wrap: nowrap;
+    padding: 0 15px;
   }
-  
+
   .language-switcher {
     margin: 0;
   }
-  
+
   /* RTL adjustments for mobile */
   [dir="rtl"] .slider-nav.prev {
     right: 15px;
     left: auto;
   }
-  
+
   [dir="rtl"] .slider-nav.next {
     left: 15px;
     right: auto;
+  }
+
+  /* Fix for hero titles on small screens */
+  .hero-title {
+    font-size: 2.2rem !important;
+    line-height: 1.2;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem !important;
   }
 }
 
@@ -489,7 +586,8 @@ main {
   width: 100%;
   height: 100%;
   background-size: cover;
-  background-position: center;
+  background-position: center 30%;
+  /* Shift up to show more head area */
   background-repeat: no-repeat;
   display: flex;
   align-items: center;
@@ -500,13 +598,28 @@ main {
   text-align: center;
 }
 
+.slide::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3));
+  z-index: 1;
+}
+
 .slide.active {
   opacity: 1;
 }
 
 .slide-content {
+  position: relative;
+  z-index: 2;
   max-width: 800px;
   padding: 40px 20px;
+  margin-top: 150px;
+  /* Safe clearance for the large hanging logo */
   animation: slideUp 1s ease-out;
 }
 
@@ -525,6 +638,7 @@ main {
     opacity: 0;
     transform: translateY(30px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -600,44 +714,61 @@ main {
     width: 40px;
     height: 40px;
   }
-  
+
   .slider-nav.prev {
     left: 15px;
   }
-  
+
   .slider-nav.next {
     right: 15px;
   }
-  
+
   .slider-dots {
     bottom: 20px;
   }
-  
+
   .dot {
     width: 10px;
     height: 10px;
   }
-  
+
   .slide-content {
     padding: 30px 20px;
     margin: 0 10px;
   }
 }
+
 /* Industry Cards with Background Images */
 .industry-card {
   position: relative;
-  min-height: 200px;
+  min-height: 400px;
+  /* Increased height for much larger cards */
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
   overflow: hidden;
-  border-radius: 15px;
-  transition: all 0.3s ease;
+  border-radius: 24px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), background-image 1s ease-in-out;
+  padding: 40px;
+  /* More padding for larger cards */
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .industry-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  transform: translateY(-12px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* Base overlay for better text readability */
+.industry-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%);
+  z-index: 1;
 }
 
 .industry-card::before {
@@ -647,9 +778,10 @@ main {
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(45deg, rgba(102, 126, 234, 0.8), rgba(118, 75, 162, 0.8));
+  background: linear-gradient(45deg, rgba(102, 126, 234, 0.6), rgba(118, 75, 162, 0.6));
   opacity: 0;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.4s ease;
+  z-index: 2;
 }
 
 .industry-card:hover::before {
@@ -659,35 +791,155 @@ main {
 .industry-card .card-title,
 .industry-card .card-text {
   position: relative;
-  z-index: 2;
+  z-index: 3;
 }
 
 .industry-card .card-title {
-  font-size: 1.4rem;
-  font-weight: 700;
-  margin-bottom: 10px;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 .industry-card .card-text {
-  font-size: 1rem;
+  font-size: 1.05rem;
   line-height: 1.5;
-  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
 }
 
-/* Responsive adjustments for industry cards */
-@media (max-width: 768px) {
-  .industry-card {
-    min-height: 180px;
+/* Industry Slider Styles */
+.industry-slider-container {
+  position: relative;
+  overflow: visible;
+  /* Allow arrows to sit outside the mask */
+  padding: 20px 0 80px;
+  /* Reduced side padding, using mask instead */
+  margin: 0;
+}
+
+.industry-slider-mask {
+  overflow: hidden;
+  /* This hides the cards that are not in view */
+  width: 100%;
+  padding: 20px 0;
+}
+
+.industry-grid-track {
+  display: flex;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  width: 100%;
+}
+
+.industry-slide-item {
+  flex: 0 0 33.333333%;
+  min-width: 33.333333%;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1200px) {
+  .industry-slider-container {
+    padding: 20px 40px 80px;
   }
-  
-  .industry-card .card-title {
-    font-size: 1.2rem;
+}
+
+@media (max-width: 992px) {
+  .industry-slide-item {
+    flex: 0 0 50%;
   }
-  
-  .industry-card .card-text {
-    font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .industry-slide-item {
+    flex: 0 0 100%;
+    min-width: 100%;
   }
+
+  .industry-slider-container {
+    padding: 20px 0 80px;
+    /* Remove side padding on mobile */
+    overflow: hidden;
+    /* Prevent arrows from causing overflow */
+  }
+
+  .industry-nav {
+    display: none;
+    /* Hide arrows on small mobile */
+  }
+}
+
+.industry-nav {
+  position: absolute;
+  top: 45%;
+  /* Center relative to cards */
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+  color: #1a365d;
+  transition: all 0.3s ease;
+}
+
+.industry-nav:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 12px 30px rgba(102, 126, 234, 0.4);
+}
+
+.industry-nav.prev {
+  left: -65px;
+  /* Significantly outside the masked cards */
+}
+
+.industry-nav.next {
+  right: -65px;
+  /* Significantly outside the masked cards */
+}
+
+[dir="rtl"] .industry-nav.prev {
+  left: auto;
+  right: -65px;
+}
+
+[dir="rtl"] .industry-nav.next {
+  right: auto;
+  left: -65px;
+}
+
+.industry-dots {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+.industry-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #cbd5e0;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.industry-dot.active {
+  background: #667eea;
+  width: 25px;
+  border-radius: 5px;
 }
 
 /* RTL Support for Arabic */
@@ -696,11 +948,35 @@ main {
 }
 
 [dir="rtl"] .header-content {
-  flex-direction: row-reverse;
+  display: flex;
+}
+
+.language-switcher-btn {
+  background: linear-gradient(135deg, #667eea 0%, #4a90e2 100%);
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 4px 10px rgba(102, 126, 234, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.language-switcher-btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 15px rgba(102, 126, 234, 0.5);
+  filter: brightness(1.1);
 }
 
 [dir="rtl"] .nav {
-  flex-direction: row-reverse;
+  /* Removed row-reverse, let browser handle RTL naturally */
+  gap: 15px;
+  /* Tighter gap for Arabic text */
 }
 
 [dir="rtl"] .hero-buttons {
@@ -747,4 +1023,69 @@ main {
 [dir="rtl"] .language-switcher {
   margin-left: 0;
   margin-right: 20px;
+}
+
+/* Industry Page Hero Slideshow */
+.industry-hero {
+  height: 100vh;
+  min-height: 600px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  transition: background-image 1.5s ease-in-out;
+  position: relative;
+  overflow: hidden;
+}
+
+.industry-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4));
+  z-index: 1;
+}
+
+.industry-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  padding: 40px 20px;
+  margin-top: 150px;
+  /* Safe clearance for the large hanging logo */
+  animation: slideUp 1s ease-out;
+}
+
+.industry-hero .hero-title {
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 25px;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.industry-hero .hero-subtitle {
+  font-size: 1.6rem;
+  font-weight: 400;
+  max-width: 700px;
+  margin: 0 auto;
+  opacity: 0.95;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 768px) {
+  .industry-hero .hero-title {
+    font-size: 2.8rem;
+  }
+
+  .industry-hero .hero-subtitle {
+    font-size: 1.3rem;
+  }
 }

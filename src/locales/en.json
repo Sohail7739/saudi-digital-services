@@ -1,6 +1,6 @@
 {
   "header": {
-    "logo": "Saudi Digital",
+    "logo": "dehaa technology",
     "nav": {
       "home": "Home",
       "about": "About",
@@ -360,7 +360,7 @@
   },
   "footer": {
     "company": {
-      "name": "Saudi Digital",
+      "name": "dehaa technology",
       "tagline": "Your Business, Online & Growing",
       "description": "Digital Solutions for Saudi Businesses"
     },
@@ -386,12 +386,12 @@
     },
     "contact": {
       "title": "Contact Info",
-      "phone": "📞 +966 555 350 000",
-      "email": "📧 info@saudidigital.com",
+      "phone": "📞 +966 579 468 040",
+      "email": "📧 dehaatechnology@gmail.com",
       "whatsapp": "📱 WhatsApp Available",
       "location": "🏢 Riyadh, Saudi Arabia"
     },
-    "copyright": "© 2026 Saudi Digital Services. All rights reserved."
+    "copyright": "© 2026 dehaa technology. All rights reserved."
   },
   "services": {
     "hero": {

@@ -20,20 +20,22 @@ const translations: Record<Language, Translations> = {
 };
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [language, setLanguage] = useState<Language>('en');
+  const [language, setLanguage] = useState<Language>('ar');
 
   useEffect(() => {
-    // Get saved language from localStorage or default to 'en'
+    // Force reset for this session to ensure Arabic default takes effect
     const savedLanguage = localStorage.getItem('language') as Language;
-    if (savedLanguage && (savedLanguage === 'en' || savedLanguage === 'ar')) {
+    if (savedLanguage === 'ar' || savedLanguage === 'en') {
       setLanguage(savedLanguage);
+    } else {
+      setLanguage('ar');
     }
   }, []);
 
   useEffect(() => {
     // Save language to localStorage
     localStorage.setItem('language', language);
-    
+
     // Update document direction and language
     document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
     document.documentElement.lang = language;
@@ -42,7 +44,7 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const t = (key: string): any => {
     const keys = key.split('.');
     let value: any = translations[language];
-    
+
     for (const k of keys) {
       if (value && typeof value === 'object' && k in value) {
         value = value[k];
@@ -59,7 +61,7 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
         break;
       }
     }
-    
+
     return value !== undefined ? value : key;
   };
 

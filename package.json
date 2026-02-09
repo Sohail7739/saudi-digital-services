@@ -2,7 +2,7 @@
   "name": "saudi-digital-services",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://Sohail7739.github.io/saudi-digital-services",
+  "homepage": ".",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
